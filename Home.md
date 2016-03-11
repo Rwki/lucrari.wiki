@@ -1,3 +1,1 @@
-Welcome to the lucrari wiki!
-
-Arhitectura aplicației
+Aplicație pentru gestionarea unui cabinet stomatologic
