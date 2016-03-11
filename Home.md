@@ -4,8 +4,11 @@ Aplicație pentru gestionarea unui cabinet stomatologic
 
 * Calendar
 * Pacienți
+  * Adăugare pacient
 * Doctori
+  * Adăugare doctor
 * Rapoarte
+  * Programări
 * Ajutor
 * Despre
 * Log out
